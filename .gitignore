@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Real user contracts and friction logs never enter the repo
+COLLABORATION_CONTRACT.local.md
+friction-log.local.md
+*.local.json
