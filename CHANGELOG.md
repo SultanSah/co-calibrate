@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Muse-first guide (`docs/muse-guide.md`, Chinese in `docs/zh-CN/`):
+  native setup across memory topics, side chats, scheduled reviews, and
+  approval options; one-shot setup prompt; interception ledger; scope and
+  precedence rules. `SKILL.md` gains a Muse section.
 - Bilingual repository: full Simplified Chinese README (`README.zh-CN.md`)
   with language switcher on both READMEs, Chinese method / scheduling /
   privacy docs under `docs/zh-CN/`, and a Chinese contract template under

@@ -17,6 +17,14 @@ CoCalibrate is not another giant system prompt. It is a four-step calibration lo
 
 The user does not have to become a better prompt engineer. The assistant learns how to absorb ambiguity, preserve approved work, and ask only when a choice would materially change the outcome.
 
+## On Muse (primary platform)
+
+CoCalibrate is designed for Muse first: persistent memory, side chats,
+scheduled reviews, and approval options run the whole loop natively.
+[docs/muse-guide.md](docs/muse-guide.md) has the native setup, a one-shot
+setup prompt to paste into your main chat, the interception ledger, and
+scope/precedence rules.
+
 ## Quick start: 10 minutes, no installation
 
 Run the four prompts in order in the assistant you already use:

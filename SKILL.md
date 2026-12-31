@@ -35,3 +35,21 @@ contract. The user keeps working naturally; the assistant adapts.
 - Keep the contract to one screen; retire rules before adding new ones.
 - The contract governs collaboration style only. It grants no permissions
   and overrides no safety, spending, sending, or deletion gates.
+
+## On Muse (primary platform)
+
+- Save the contract to `~/memory/topics/co-calibrate.md` with a one-line
+  pointer in `~/MEMORY.md`. Never paste it into `SOUL.md` or `AGENTS.md`.
+- Keep an append-only friction log at
+  `~/memory/topics/co-calibrate-friction.md`: pattern tags and dates only,
+  plus one `date · rule id · intercepted` line whenever a rule fires and
+  prevents a repeat correction.
+- Schedule the weekly review as a cron reporting into a side chat named
+  `协作校准`. Proposals arrive as tappable options with a recommendation;
+  saving happens only after approval, and you report the exact file and
+  section changed.
+- Scope: main-chat rules are global; project rules live in that project's
+  side-chat memory and win inside the project. Precedence: user's latest
+  instruction > contract > defaults. Approval gates are never overridden.
+- Cap active rules at about a dozen; retire before adding. Three friction
+  tags of one pattern trigger an early one-pattern review proposal.
