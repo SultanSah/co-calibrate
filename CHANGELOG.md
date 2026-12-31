@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- CHAOS Calibration Thinking System (`docs/thinking-system.md`, Chinese in
+  `docs/zh-CN/`): ten classic thinking methods routed by judgment risk
+  inside the calibration loop, five layers, decision record template, and
+  the CAC-Lab relation with a proposed joint experiment CAC-E02.
 - Muse-first guide (`docs/muse-guide.md`, Chinese in `docs/zh-CN/`):
   native setup across memory topics, side chats, scheduled reviews, and
   approval options; one-shot setup prompt; interception ledger; scope and

@@ -17,6 +17,15 @@ CoCalibrate is not another giant system prompt. It is a four-step calibration lo
 
 The user does not have to become a better prompt engineer. The assistant learns how to absorb ambiguity, preserve approved work, and ask only when a choice would materially change the outcome.
 
+## The thinking system
+
+The loop is wrapped in a five-layer thinking system: ten classic methods
+routed by judgment risk, each required to produce a checkable artifact,
+trained on real friction and retired when they stop firing.
+[docs/thinking-system.md](docs/thinking-system.md) defines the layers, the
+routing table, the training loop, and the relation to CERULEON Agent Core
+(CAC-Lab).
+
 ## On Muse (primary platform)
 
 CoCalibrate is designed for Muse first: persistent memory, side chats,

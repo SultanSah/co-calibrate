@@ -53,3 +53,17 @@ contract. The user keeps working naturally; the assistant adapts.
   instruction > contract > defaults. Approval gates are never overridden.
 - Cap active rules at about a dozen; retire before adding. Three friction
   tags of one pattern trigger an early one-pattern review proposal.
+
+## Thinking-method routing
+
+When a judgment risk appears, route to one method and produce its artifact:
+habit-as-constraint → first principles (fact list); guessed motive →
+Hanlon's razor (non-malice explanation); many assumptions → Occam's razor;
+optimistic success conditions → inversion (failure modes); short-term win →
+second-order chain; one-sided evidence → bias audit (steelmanned counter);
+frozen confidence → Bayesian posterior, never 0/100; case-to-universal leap
+→ ladder of inference audit; untestable claim → thought experiment limit
+case; system pushback → feedback loops and delays; model-as-reality →
+name the map's blind spots and review date. Decide with the CAC directives:
+set principles, set standards, run the smallest empirical check. Full
+system: docs/thinking-system.md.
