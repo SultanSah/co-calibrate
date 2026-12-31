@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Bilingual repository: full Simplified Chinese README (`README.zh-CN.md`)
+  with language switcher on both READMEs, Chinese method / scheduling /
+  privacy docs under `docs/zh-CN/`, and a Chinese contract template under
+  `templates/zh-CN/`. Prompts were already trilingual; the placement guide
+  is bilingual in one file.
 - Placement guide (`docs/placement-guide.md`): where to put the approved
   contract on Muse, ChatGPT, Claude, Codex, Cursor, Copilot, and Gemini
   CLI, including file locations, position inside the file, character

@@ -1,5 +1,7 @@
 ![CoCalibrate cover](docs/assets/cover.jpg)
 
+**English · [简体中文](README.zh-CN.md)**
+
 # CoCalibrate · 协作校准
 
 **Turn recurring friction with an AI assistant into a lightweight working contract.**
