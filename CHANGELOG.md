@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Placement guide (`docs/placement-guide.md`): where to put the approved
+  contract on Muse, ChatGPT, Claude, Codex, Cursor, Copilot, and Gemini
+  CLI, including file locations, position inside the file, character
+  limits, and how to verify it loaded. Bilingual (English / 中文).
+
 ## 0.1.0 — 2026-12-31
 
 - Four-step calibration loop as copy-ready prompts in Chinese, English,

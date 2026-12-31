@@ -21,7 +21,7 @@ Run the four prompts in order in the assistant you already use:
 - [English prompts](prompts/en/README.md)
 - [日本語プロンプト](prompts/ja/README.md)
 
-Then copy the approved result into [the contract template](templates/COLLABORATION_CONTRACT.md). Put that file wherever your assistant reads standing instructions: project instructions, `AGENTS.md`, `CLAUDE.md`, a memory note, or a custom-instructions field.
+Then copy the approved result into [the contract template](templates/COLLABORATION_CONTRACT.md). Put that file wherever your assistant reads standing instructions: project instructions, `AGENTS.md`, `CLAUDE.md`, a memory note, or a custom-instructions field. [docs/placement-guide.md](docs/placement-guide.md) shows, per platform (Muse, ChatGPT, Claude, Codex, Cursor, Copilot, Gemini CLI), exactly which file or field, which position, and how to find and verify it.
 
 ## Scheduled calibration
 
